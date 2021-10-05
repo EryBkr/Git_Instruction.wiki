@@ -22,3 +22,10 @@ Sabit branch seçenekleri oluşturularak (Test Branch i gibi) sorumluluklara gö
 ## Head Kavramı
 * Head kavramı üzerinde işlem yapılan commit i ve branch i temsil etmektedir.
 
+## Merge Türleri
+### Fast Foward Merge
+* Birleştirilecek olan branch oluştuktan sonra ana branch üzerinde hiç commit atılmamış ise bu merge tekniği **_Fast Foward Merge_** ile gerçekleşir.
+* `--no-ff` `-ff` gibi parametrelerle manipüle edilebilir.
+### 3 Way Merge
+* Fast Forward Merge 'ten ziyade yeni branch oluştuktan sonra da ana branch üzerinde değişiklik yapılmış ise uygulanan Merge tekniğidir.
+* Conflicts oluşma ihtimali vardır.
