@@ -1,1 +1,6 @@
-##
+## Gitignore
+* Projelerimizde **_Staging Area_** eklenmesini istemediğimiz dosyaları belirlediğimiz bir git dosyasıdır
+* `.gitignore` şeklinde tanımlanmaktadır içerisine eklenmesini istemediğimiz klasörüleri ve dosyaları tanımlarız
+* `*.txt` şeklinde uzantıya bağlı olarakta iptal edebilirim. `!file.txt` şeklinde ise kabul edilecek txt uzantılı (uzantı burada örnek) dosyaları da belirtebilirim.
+* Staging Area ya dana önce aldığımız dosyaları ignore dosyamıza ekleyerek aynı commit üzerinde iptal edemeyiz, bunun için `git update-index --asssume-unchanged [file name]` komutu ile dosyayı staging area ya ekleyebiliriz. (Geri almak istersen `--no-assume-unchanged` parametresiyle kullanmalıyız)
+* Framework ve dillere özgü hazır ignore dosyaları mevcuttur
