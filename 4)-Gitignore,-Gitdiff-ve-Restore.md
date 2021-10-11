@@ -4,3 +4,8 @@
 * `*.txt` şeklinde uzantıya bağlı olarakta iptal edebilirim. `!file.txt` şeklinde ise kabul edilecek txt uzantılı (uzantı burada örnek) dosyaları da belirtebilirim.
 * Staging Area ya dana önce aldığımız dosyaları ignore dosyamıza ekleyerek aynı commit üzerinde iptal edemeyiz, bunun için `git update-index --asssume-unchanged [file name]` komutu ile dosyayı staging area ya ekleyebiliriz. (Geri almak istersen `--no-assume-unchanged` parametresiyle kullanmalıyız)
 * Framework ve dillere özgü hazır ignore dosyaları mevcuttur
+
+## Gitdiff
+* İki commit veya iki branch arasında ki farklılıkları görmemizi sağlayan komut
+* `git diff [version 1] [version 2]` şeklinde kullanılır
+
