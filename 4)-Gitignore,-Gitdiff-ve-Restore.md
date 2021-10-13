@@ -8,4 +8,7 @@
 ## Gitdiff
 * İki commit veya iki branch arasında ki farklılıkları görmemizi sağlayan komut
 * `git diff [version 1] [version 2]` şeklinde kullanılır
+* `git diff` komutuyla son commit ile working directory kıyaslaması da yapılabilir (son değişiklikleri commit etmemiş olabiliriz)
+* Commit edilmemiş değişikleri algılarken yeni eklenen dosyalar eski committe yer almadığı için onları kıyaslayamaz.Kıyaslanmasını istersek `git diff --cached` ile bunu yapabiliriz.
+
 
