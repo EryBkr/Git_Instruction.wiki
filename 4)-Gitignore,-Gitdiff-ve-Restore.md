@@ -11,4 +11,7 @@
 * `git diff` komutuyla son commit ile working directory kıyaslaması da yapılabilir (son değişiklikleri commit etmemiş olabiliriz)
 * Commit edilmemiş değişikleri algılarken yeni eklenen dosyalar eski committe yer almadığı için onları kıyaslayamaz.Kıyaslanmasını istersek `git diff --cached` ile bunu yapabiliriz.
 
+## Restore
+* `git restore --staged [file name]` komutu yapılan değişiklikleri staging area dan çıkartabiliriz.Daha sonra `git restore [file name]` ile eski haline gelebiliriz.
+
 
