@@ -6,3 +6,7 @@
 * `git tag -d [tag name]` komutu ile mevcut etiketi kaldırabiliriz
 * `git tag [tag name] [commit id]` komutuyla diğer commitlerimizi tag leyebiliriz.
 * `git checkout [tag name]` komutu ile o tag ler arası geçiş yapabiliriz.
+
+## Remote Repository
+* `git push origin master [tag name]` komutu ile var olan tag'a ait çalışmamı pushlayabilirim.
+* `git push origin -d [tag name]` komutuyla uzak sunucudaki gerekli tag i silebiliriz.
